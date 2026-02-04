@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Predictor</title>
+</head>
+<body>
+    <h2>House Price Prediction</h2>
+
+    <form method="POST">
+        Average Rooms (RM): <input type="text" name="rm"><br><br>
+        % Lower Status (LSTAT): <input type="text" name="lstat"><br><br>
+        Pupil Teacher Ratio (PTRATIO): <input type="text" name="ptratio"><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if result %}
+        <h3>Predicted Price: {{ result }}</h3>
+    {% endif %}
+</body>
+</html>
+
